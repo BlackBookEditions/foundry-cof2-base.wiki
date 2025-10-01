@@ -1,1 +1,1 @@
-Vous trouverez ici la version pdf du Guide du système : 
+Vous trouverez ici la version pdf du Guide du système : [Guide officiel du système COF 2](files/Guide_officiel_du_système_COF2.pdf "Guide officiel du système COF 2")
