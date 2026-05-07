@@ -1,1 +1,3 @@
-Vous trouverez ici la version pdf du Guide du système : [Guide officiel du système COF 2](https://raw.githubusercontent.com/wiki/BlackBookEditions/foundry-cof2-base/Guide_officiel_du_système_COF2.pdf)
+Vous trouverez ici la version pdf du Guide du système pour Foundry V14 : [Guide officiel du système COF 2 version 2.1.0](https://raw.githubusercontent.com/wiki/BlackBookEditions/foundry-cof2-base/Guide_officiel_du_système_COF2.pdf)
+
+Vous trouverez ici la version pdf du Guide du système pour Foundry V13 : [Guide officiel du système COF 2 version 1.4.0](https://raw.githubusercontent.com/wiki/BlackBookEditions/foundry-cof2-base/Guide_officiel_du_système_COF2_1.4.0.pdf)
